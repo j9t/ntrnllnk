@@ -1,6 +1,6 @@
 # ntrnllnk—Automatic Internal Linking for WordPress
 
-[![Build status](https://github.com/j9t/ntrnllnk/workflows/Tests/badge.svg)](https://github.com/j9t/ntrnllnk/actions) [![GitHub Sponsors](https://badgen.net/static/Support/Open%20Source/cyan)](https://github.com/sponsors/j9t)
+[![Test status](https://github.com/j9t/ntrnllnk/workflows/Tests/badge.svg)](https://github.com/j9t/ntrnllnk/actions) <!-- [![GitHub Sponsors](https://badgen.net/static/Support/Open%20Source/cyan)](https://github.com/sponsors/j9t) --> [![Releases limited in December—consider supporting the maintainer](https://badgen.net/static/Releases%20limited%20in%20December/Maintainer%20is%20underfunded/red)](https://github.com/sponsors/j9t)
 
 ntrnllnk is a configurable [WordPress plugin](https://wordpress.org/plugins/ntrnllnk/) for internal linking. It finds related posts automatically—without any manual input—and links them in two ways: in the content and in a “Further reading” list after each post. It’s optimized for English and German content.
 
