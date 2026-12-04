@@ -11,7 +11,7 @@ ntrnllnk is a configurable [WordPress plugin](https://wordpress.org/plugins/ntrn
 
 ## Usage
 
-Install and activate the plugin. A minute after activation, it computes related posts for all published posts; from then on, it keeps them up to date by itself. Its settings are under _Settings_ → _ntrnllnk_.
+Install and activate the plugin. A minute after activation, it computes related posts for all published posts; from then on, it keeps them up-to-date by itself. Its settings are under _Settings_ → _ntrnllnk_.
 
 ### Related Posts
 
