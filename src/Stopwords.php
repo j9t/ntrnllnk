@@ -31,6 +31,11 @@ final class Stopwords {
 			default => [],
 		};
 
-		return array_fill_keys( $words, true );
+		$lookup = [];
+		foreach ( $words as $word ) {
+			$lookup[ $word ] = true;
+		}
+
+		return $lookup;
 	}
 }
